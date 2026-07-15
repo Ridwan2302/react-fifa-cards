@@ -1,0 +1,12 @@
+.App {
+  min-height: 100vh;
+  padding: 2.5rem 1rem;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.app-title {
+  text-align: center;
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
